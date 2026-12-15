@@ -9,12 +9,12 @@
     :root {
       --bg: #f6f4ef;
       --surface: #ffffff;
-      --ink: #172230;
-      --muted: #5b6775;
-      --accent: #1d4ed8;
-      --accent-dark: #1e3a8a;
-      --gold: #b45309;
-      --border: #e2dfd7;
+      --ink: #18222f;
+      --muted: #5f6c7b;
+      --accent: #1e40af;
+      --accent-dark: #172554;
+      --gold: #92400e;
+      --border: #e5e1d8;
       --success: #15803d;
     }
 
@@ -35,29 +35,34 @@
       background-color: var(--bg);
       color: var(--ink);
       line-height: 1.65;
-      padding-bottom: 40px;
+      padding-bottom: 36px;
     }
 
     header {
-      background: linear-gradient(135deg, #172230 0%, #1e3a8a 100%);
-      color: #ffffff;
-      padding: 28px 16px 24px;
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 22px 16px 20px;
       text-align: center;
-      border-bottom: 4px solid #d97706;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 16px;
     }
 
     .lang-bar {
       display: flex;
       justify-content: center;
       gap: 8px;
-      margin-bottom: 16px;
+      margin-bottom: 14px;
       flex-wrap: wrap;
     }
 
     .lang-btn {
-      background: rgba(255, 255, 255, 0.14);
-      color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.35);
+      background-color: #f3f1ec;
+      color: var(--ink);
+      border: 1px solid var(--border);
       padding: 6px 14px;
       border-radius: 999px;
       font-size: 0.88rem;
@@ -66,41 +71,43 @@
     }
 
     .lang-btn.active {
-      background: #f59e0b;
-      color: #172230;
-      border-color: #f59e0b;
+      background-color: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
     }
 
     header h1 {
-      font-size: 1.5rem;
+      font-size: 1.48rem;
       font-weight: 800;
-      margin-bottom: 6px;
+      color: var(--ink);
+      margin-bottom: 4px;
       line-height: 1.35;
     }
 
     .subtitle-en {
-      font-size: 1.02rem;
+      font-size: 1rem;
       font-weight: 700;
-      color: #fde68a;
+      color: var(--accent);
       margin-bottom: 10px;
       direction: ltr;
     }
 
     header p {
-      font-size: 0.94rem;
-      color: #e2e8f0;
+      font-size: 0.92rem;
+      color: var(--muted);
       max-width: 720px;
       margin: 0 auto 12px;
     }
 
     .contact-banner {
       display: inline-block;
-      background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(255, 255, 255, 0.3);
-      padding: 10px 14px;
+      background-color: #faf8f3;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      padding: 9px 14px;
       border-radius: 10px;
       font-size: 0.88rem;
-      color: #fef3c7;
+      margin-bottom: 12px;
     }
 
     .quick-nav {
@@ -108,55 +115,50 @@
       flex-wrap: wrap;
       justify-content: center;
       gap: 8px;
-      margin-top: 14px;
+      margin-top: 6px;
     }
 
     .quick-link {
       display: inline-block;
-      background: rgba(255, 255, 255, 0.14);
-      color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.28);
+      background-color: #f3f1ec;
+      color: var(--ink);
+      border: 1px solid var(--border);
       text-decoration: none;
       font-size: 0.82rem;
       font-weight: 700;
-      padding: 6px 12px;
+      padding: 5px 12px;
       border-radius: 999px;
     }
 
-    .container {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 0 16px;
-    }
-
     .section-header {
-      margin: 26px 0 12px;
-      padding: 0 12px;
+      margin: 24px 0 12px;
+      padding-right: 12px;
       border-right: 4px solid var(--accent);
-      scroll-margin-top: 16px;
     }
 
     body[dir="ltr"] .section-header {
+      padding-right: 0;
+      padding-left: 12px;
       border-right: none;
       border-left: 4px solid var(--accent);
     }
 
     .section-header h2 {
-      font-size: 1.25rem;
+      font-size: 1.2rem;
       color: var(--ink);
     }
 
     .section-sub {
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-weight: 700;
       color: var(--muted);
       margin-top: 2px;
     }
 
     .section-note {
-      font-size: 0.88rem;
-      color: var(--gold);
+      font-size: 0.86rem;
       font-weight: 700;
+      color: var(--gold);
       margin-top: 4px;
     }
 
@@ -167,59 +169,58 @@
     }
 
     .card {
-      background: var(--surface);
+      background-color: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px;
+      border-radius: 12px;
+      padding: 15px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
     }
 
     .card-thumb {
       width: 100%;
-      height: 220px;
+      height: 210px;
       object-fit: cover;
-      border-radius: 10px;
+      border-radius: 8px;
       border: 1px solid var(--border);
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       background-color: #f3f1ec;
     }
 
     .badge {
       display: inline-block;
       align-self: flex-start;
-      background: #eff6ff;
+      background-color: #eff6ff;
       color: var(--accent-dark);
       font-size: 0.78rem;
       font-weight: 700;
-      padding: 4px 10px;
+      padding: 3px 10px;
       border-radius: 999px;
       margin-bottom: 8px;
     }
 
     .badge.book {
-      background: #fef3c7;
+      background-color: #fef3c7;
       color: #92400e;
     }
 
     .badge.extra {
-      background: #f1f5f9;
+      background-color: #f1f5f9;
       color: #334155;
     }
 
     .card h3 {
-      font-size: 1.06rem;
-      margin-bottom: 4px;
+      font-size: 1.04rem;
       color: var(--ink);
+      margin-bottom: 4px;
       line-height: 1.45;
     }
 
     .title-en {
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       font-weight: 700;
-      color: var(--accent-dark);
+      color: var(--accent);
       margin-bottom: 8px;
       line-height: 1.35;
       direction: ltr;
@@ -233,7 +234,7 @@
     }
 
     .price {
-      font-size: 1rem;
+      font-size: 0.98rem;
       font-weight: 800;
       color: var(--success);
       margin-bottom: 10px;
@@ -246,48 +247,49 @@
       color: #ffffff;
       text-decoration: none;
       font-weight: 700;
-      padding: 10px 12px;
-      border-radius: 10px;
-      font-size: 0.9rem;
+      padding: 9px 12px;
+      border-radius: 8px;
+      font-size: 0.88rem;
     }
 
     footer {
-      margin-top: 34px;
-      background: var(--surface);
+      margin-top: 32px;
+      background-color: var(--surface);
       border-top: 1px solid var(--border);
       padding: 22px 16px;
       text-align: center;
     }
 
     footer h3 {
-      font-size: 1.08rem;
+      font-size: 1.06rem;
       margin-bottom: 6px;
+      color: var(--ink);
     }
 
     footer p {
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       color: var(--muted);
-      margin-bottom: 6px;
+      margin-bottom: 8px;
     }
 
     .delivery-note {
       font-size: 0.86rem;
       color: var(--ink);
-      background: #fafaf9;
-      border: 1px dashed var(--border);
+      background-color: #faf8f3;
+      border: 1px solid var(--border);
       border-radius: 10px;
       padding: 10px 12px;
       max-width: 720px;
-      margin: 10px auto 12px;
+      margin: 0 auto 10px;
     }
 
     .wa-number {
-      font-size: 1rem;
+      font-size: 0.98rem;
       font-weight: 800;
       color: var(--accent-dark);
       direction: ltr;
       display: inline-block;
-      margin: 6px 0 12px;
+      margin-bottom: 12px;
     }
 
     body.en-only .ar-text {
@@ -471,76 +473,4 @@
         </div>
         <div>
           <div class="price">٣٥ جنيه مصري • 35 EGP</div>
-          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%83%D8%AA%D8%A7%D8%A8%20%D9%83%D9%86%D8%AA%20%D9%83%D8%A7%D9%81%D8%B1%D8%A7%20%D8%A8%D9%84%D8%B9%D8%A8%D9%8A%20%D9%84%D9%83%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%85" target="_blank" rel="noopener">اطلب عبر واتساب (رسائل فقط)</a>
-        </div>
-      </div>
-    </div>
-
-    <div id="sec-covers" class="section-header">
-      <h2 class="ar-text">أغلفة مؤرشفة ومنتجة وصور الإصدارات</h2>
-      <div class="section-sub en-text">Archived &amp; Production Covers &amp; Release Images</div>
-      <div class="section-note">تظهر الصور المرفوعة في المستودع تلقائيًا | Uploaded repo images appear automatically</div>
-    </div>
-
-    <div class="grid">
-      <div class="card">
-        <div>
-          <img class="card-thumb" src="1797097835060.jpg" alt="غلاف إصدار 1" onerror="this.style.display='none'" />
-          <span class="badge extra">غلاف | Cover</span>
-          <h3 class="ar-text">غلاف إصدار (1)</h3>
-          <div class="title-en en-text">Release Cover (1)</div>
-          <div class="meta">1797097835060.jpg</div>
-        </div>
-        <div>
-          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%BA%D9%84%D8%A7%D9%81%20%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%201" target="_blank" rel="noopener">استفسار عبر واتساب</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div>
-          <img class="card-thumb" src="covers/1000014438.jpg" alt="غلاف إصدار 2" onerror="this.style.display='none'" />
-          <span class="badge extra">غلاف | Cover</span>
-          <h3 class="ar-text">غلاف إصدار (2)</h3>
-          <div class="title-en en-text">Release Cover (2)</div>
-          <div class="meta">covers/1000014438.jpg</div>
-        </div>
-        <div>
-          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%BA%D9%84%D8%A7%D9%81%20%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%202" target="_blank" rel="noopener">استفسار عبر واتساب</a>
-        </div>
-      </div>
-    </div>
-
-    <div id="sec-art" class="section-header">
-      <h2 class="ar-text">أعمال فنية</h2>
-      <div class="section-sub en-text">Artistic Works</div>
-      <div class="section-note">نماذج شمعية للمجوهرات والأطقم، ومنحوتات وتشكيلات زخرفية وأغلفة</div>
-    </div>
-
-    <div class="grid">
-      <div class="card">
-        <div>
-          <span class="badge extra">فن | Art</span>
-          <h3 class="ar-text">نماذج شمعية للمجوهرات والأطقم</h3>
-          <div class="title-en en-text">Wax Jewelry Master Models &amp; Sets</div>
-          <div class="meta">ماستر موديل شمعي مخصص للسباكة في الورش (بدون أحجار أو أشخاص).</div>
-        </div>
-        <div>
-          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%86%D9%85%D8%A7%D8%B0%D8%AC%20%D8%A7%D9%84%D8%B4%D9%85%D8%B9%D9%8A%D8%A9%20%D9%84%D9%84%D9%85%D8%AC%D9%88%D9%87%D8%B1%D8%A7%D8%AA" target="_blank" rel="noopener">تواصل عبر واتساب</a>
-        </div>
-      </div>
-
-      <div class="card">
-        <div>
-          <span class="badge extra">نحت | Sculpture</span>
-          <h3 class="ar-text">نحت وتشكيل زخرفي ومجسمات</h3>
-          <div class="title-en en-text">Sculptures &amp; Decorative Modeling</div>
-          <div class="meta">أعمال نحت وتشكيل فني وزخرفي وتناسق نسب وتفاصيل بارزة.</div>
-        </div>
-        <div>
-          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D9%86%D8%AD%D8%AA%20%D9%88%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84" target="_blank" rel="noopener">تواصل عبر واتساب</a>
-        </div>
-      </div>
-    </div>
-
-    <div id="sec-letters" class="section-header">
-      <h2 class="ar-text">رسائل إلى
+          <a class="btn-wa" href="
