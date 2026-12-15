@@ -5,10 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>متجر المسلم المذكور في الكتاب المقدس | The Muslim Mentioned in the Bible Store</title>
   <meta name="description" content="إصدارات وبوسترات A3 وكتب وأقسام فنية وفكرية متاحة للطلب والتواصل المباشر عبر واتساب (رسائل فقط) باللغة العربية والإنجليزية." />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="متجر المسلم المذكور في الكتاب المقدس | The Muslim Mentioned in the Bible Store" />
-  <meta property="og:description" content="بوسترات A3 (٣٠ جنيه أو ١ دولار) وكتب وأعمال فنية وأقسام متنوعة — للطلب عبر واتساب (رسائل فقط): 01010667543 (من خارج مصر: 00201010667543)." />
-  <meta property="og:locale" content="ar_AR" />
   <style>
     :root {
       --bg: #f6f4ef;
@@ -28,6 +24,12 @@
       padding: 0;
     }
 
+    html, body {
+      min-height: 100%;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
       background-color: var(--bg);
@@ -39,7 +41,7 @@
     header {
       background: linear-gradient(135deg, #172230 0%, #1e3a8a 100%);
       color: #ffffff;
-      padding: 30px 18px 26px;
+      padding: 28px 16px 24px;
       text-align: center;
       border-bottom: 4px solid #d97706;
     }
@@ -47,8 +49,8 @@
     .lang-bar {
       display: flex;
       justify-content: center;
-      gap: 10px;
-      margin-bottom: 18px;
+      gap: 8px;
+      margin-bottom: 16px;
       flex-wrap: wrap;
     }
 
@@ -70,14 +72,14 @@
     }
 
     header h1 {
-      font-size: 1.55rem;
+      font-size: 1.5rem;
       font-weight: 800;
       margin-bottom: 6px;
       line-height: 1.35;
     }
 
     .subtitle-en {
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       font-weight: 700;
       color: #fde68a;
       margin-bottom: 10px;
@@ -85,19 +87,19 @@
     }
 
     header p {
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       color: #e2e8f0;
       max-width: 720px;
-      margin: 0 auto 14px;
+      margin: 0 auto 12px;
     }
 
     .contact-banner {
       display: inline-block;
       background: rgba(255, 255, 255, 0.14);
       border: 1px solid rgba(255, 255, 255, 0.3);
-      padding: 10px 16px;
+      padding: 10px 14px;
       border-radius: 10px;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: #fef3c7;
     }
 
@@ -106,26 +108,19 @@
       flex-wrap: wrap;
       justify-content: center;
       gap: 8px;
-      margin-top: 16px;
+      margin-top: 14px;
     }
 
     .quick-link {
       display: inline-block;
-      background: rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.14);
       color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.28);
       text-decoration: none;
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 700;
       padding: 6px 12px;
       border-radius: 999px;
-      transition: background-color 0.2s;
-    }
-
-    .quick-link:hover {
-      background: rgba(245, 158, 11, 0.9);
-      color: #172230;
-      border-color: #f59e0b;
     }
 
     .container {
@@ -135,11 +130,10 @@
     }
 
     .section-header {
-      margin: 28px 0 14px;
-      padding-right: 12px;
-      padding-left: 12px;
+      margin: 26px 0 12px;
+      padding: 0 12px;
       border-right: 4px solid var(--accent);
-      scroll-margin-top: 20px;
+      scroll-margin-top: 16px;
     }
 
     body[dir="ltr"] .section-header {
@@ -148,35 +142,35 @@
     }
 
     .section-header h2 {
-      font-size: 1.3rem;
+      font-size: 1.25rem;
       color: var(--ink);
     }
 
     .section-sub {
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       font-weight: 700;
       color: var(--muted);
       margin-top: 2px;
     }
 
     .section-note {
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: var(--gold);
       font-weight: 700;
-      margin-top: 6px;
+      margin-top: 4px;
     }
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
     }
 
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 18px;
+      padding: 16px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -185,7 +179,7 @@
 
     .card-thumb {
       width: 100%;
-      height: 240px;
+      height: 220px;
       object-fit: cover;
       border-radius: 10px;
       border: 1px solid var(--border);
@@ -198,11 +192,11 @@
       align-self: flex-start;
       background: #eff6ff;
       color: var(--accent-dark);
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
       padding: 4px 10px;
       border-radius: 999px;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .badge.book {
@@ -216,33 +210,33 @@
     }
 
     .card h3 {
-      font-size: 1.1rem;
+      font-size: 1.06rem;
       margin-bottom: 4px;
       color: var(--ink);
       line-height: 1.45;
     }
 
     .title-en {
-      font-size: 0.96rem;
+      font-size: 0.94rem;
       font-weight: 700;
       color: var(--accent-dark);
       margin-bottom: 8px;
-      line-height: 1.4;
+      line-height: 1.35;
       direction: ltr;
       text-align: left;
     }
 
     .meta {
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: var(--muted);
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .price {
-      font-size: 1.05rem;
+      font-size: 1rem;
       font-weight: 800;
       color: var(--success);
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .btn-wa {
@@ -252,18 +246,13 @@
       color: #ffffff;
       text-decoration: none;
       font-weight: 700;
-      padding: 11px 14px;
+      padding: 10px 12px;
       border-radius: 10px;
-      font-size: 0.92rem;
-      transition: background-color 0.2s;
-    }
-
-    .btn-wa:hover {
-      background-color: #15803d;
+      font-size: 0.9rem;
     }
 
     footer {
-      margin-top: 38px;
+      margin-top: 34px;
       background: var(--surface);
       border-top: 1px solid var(--border);
       padding: 22px 16px;
@@ -271,34 +260,34 @@
     }
 
     footer h3 {
-      font-size: 1.1rem;
+      font-size: 1.08rem;
       margin-bottom: 6px;
     }
 
     footer p {
-      font-size: 0.93rem;
+      font-size: 0.92rem;
       color: var(--muted);
       margin-bottom: 6px;
     }
 
     .delivery-note {
-      font-size: 0.88rem;
+      font-size: 0.86rem;
       color: var(--ink);
       background: #fafaf9;
       border: 1px dashed var(--border);
       border-radius: 10px;
-      padding: 10px 14px;
+      padding: 10px 12px;
       max-width: 720px;
-      margin: 10px auto 14px;
+      margin: 10px auto 12px;
     }
 
     .wa-number {
-      font-size: 1.05rem;
+      font-size: 1rem;
       font-weight: 800;
       color: var(--accent-dark);
       direction: ltr;
       display: inline-block;
-      margin: 6px 0 14px;
+      margin: 6px 0 12px;
     }
 
     body.en-only .ar-text {
@@ -328,5 +317,230 @@
 
       <div class="contact-banner">
         <span class="ar-text">للطلب عبر واتساب <strong>(رسائل فقط)</strong>: 01010667543 &bull; ومن خارج مصر: 00201010667543</span>
-        <span class="en-text"> | WhatsApp Order <strong>(Messages Only)</strong>: 01010667543
-          
+        <span class="en-text"> | WhatsApp Order <strong>(Messages Only)</strong>: 01010667543 &bull; From outside Egypt: 00201010667543</span>
+      </div>
+
+      <nav class="quick-nav" aria-label="Sections Navigation">
+        <a class="quick-link" href="#sec-posters">البوسترات | Posters</a>
+        <a class="quick-link" href="#sec-books">الكتب | Books</a>
+        <a class="quick-link" href="#sec-covers">أغلفة وصور | Covers</a>
+        <a class="quick-link" href="#sec-art">أعمال فنية | Art</a>
+        <a class="quick-link" href="#sec-letters">رسائل إلى الرئيس | Letters</a>
+        <a class="quick-link" href="#sec-strife">الفتنة الكفرية | Strife</a>
+        <a class="quick-link" href="#sec-articles">مقالات | Articles</a>
+        <a class="quick-link" href="#sec-tragedy">مأساتي | My Tragedy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <div id="sec-posters" class="section-header">
+      <h2 class="ar-text">قسم البوسترات</h2>
+      <div class="section-sub en-text">Posters Section</div>
+      <div class="section-note">سعر البوستر الواحد: ٣٠ جنيه مصري أو ١ دولار — مقاس A3 | 30 EGP or $1 — A3</div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div>
+          <span class="badge">بوستر A3 | Poster A3</span>
+          <h3 class="ar-text">بوستر الأسماء الحسنى الصحيحة</h3>
+          <div class="title-en en-text">Poster of the Authentic Most Beautiful Names</div>
+          <div class="meta">نسخة ورقية أو إلكترونية | Print or Digital</div>
+        </div>
+        <div>
+          <div class="price">٣٠ جنيه / ١ دولار • 30 EGP / $1</div>
+          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%A8%D9%88%D8%B3%D8%AA%D8%B1%20%D8%A7%D9%84%D8%A3%D8%B3%D9%85%D8%A7%D8%A1%20%D8%A7%D9%84%D8%AD%D8%B3%D9%86%D9%89%20%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%AD%D8%A9" target="_blank" rel="noopener">اطلب عبر واتساب (رسائل فقط)</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="badge">بوستر A3 | Poster A3</span>
+          <h3 class="ar-text">بوستر إسم وإهانة الضار ومشتقاته</h3>
+          <div class="title-en en-text">Poster on the Name and Insult of Ad-Darr</div>
+          <div class="meta">نسخة ورقية أو إلكترونية | Print or Digital</div>
+        </div>
+        <div>
+          <div class="price">٣٠ جنيه / ١ دولار • 30 EGP / $1</div>
+          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%A8%D9%88%D8%B3%D8%AA%D8%B1%20%D8%A5%D8%B3%D9%85%20%D9%88%D8%A5%D9%87%D8%A7%D9%86%D8%A9%20%D8%A7%D9%84%D8%B6%D8%A7%D8%B1" target="_blank" rel="noopener">اطلب عبر واتساب (رسائل فقط)</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="badge">بوستر A3 | Poster A3</span>
+          <h3 class="ar-text">بوستر النصوص من القرآن والسنة التي ليس فيها ذكر لهذا الإسم مطلقًا</h3>
+          <div class="title-en en-text">Quran and Sunnah Texts Without Mention of This Name</div>
+          <div class="meta">نسخة ورقية أو إلكترونية | Print or Digital</div>
+        </div>
+        <div>
+          <div class="price">٣٠ جنيه / ١ دولار • 30 EGP / $1</div>
+          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%A8%D9%88%D8%B3%D8%AA%D8%B1%20%D8%A7%D9%84%D9%86%D8%B5%D9%88%D8%B5%20%D8%A7%D9%84%D8%AA%D9%8A%20%D9%84%D9%8A%D8%B3%20%D9%81%D9%8A%D9%87%D8%A7%20%D8%B0%D9%83%D8%B1%20%D9%84%D9%87%D8%B0%D8%A7%20%D8%A7%D9%84%D8%A5%D8%B3%D9%85" target="_blank" rel="noopener">اطلب عبر واتساب (رسائل فقط)</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="badge">بوستر A3 | Poster A3</span>
+          <h3 class="ar-text">بوستر الهدنة والخلاص المشترك بين أتباع الأديان السماوية الثلاثة لإزالة الإهانات</h3>
+          <div class="title-en en-text">Truce and Shared Salvation Among the Three Religions</div>
+          <div class="meta">نسخة ورقية أو إلكترونية | Print or Digital</div>
+        </div>
+        <div>
+          <div class="price">٣٠ جنيه / ١ دولار • 30 EGP / $1</div>
+          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%A8%D9%88%D8%B3%D8%AA%D8%B1%20%D8%A7%D9%84%D9%87%D8%AF%D9%86%D8%A9%20%D9%88%D8%A7%D9%84%D8%AE%D9%84%D8%A7%D8%B5%20%D8%A7%D9%84%D9%85%D8%B4%D8%AA%D8%B1%D9%83" target="_blank" rel="noopener">اطلب عبر واتساب (رسائل فقط)</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="badge">بوستر A3 | Poster A3</span>
+          <h3 class="ar-text">سبب ذكر مسلم في الكتاب المقدس</h3>
+          <div class="title-en en-text">Reason for Mentioning a Muslim in the Bible</div>
+          <div class="meta">نسخة ورقية أو إلكترونية | Print or Digital</div>
+        </div>
+        <div>
+          <div class="price">٣٠ جنيه / ١ دولار • 30 EGP / $1</div>
+          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D8%A8%D9%88%D8%B3%D8%AA%D8%B1%20%D8%B3%D8%A8%D8%A8%20%D8%B0%D9%83%D8%B1%20%D9%85%D8%B3%D9%84%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D9%85%D9%82%D8%AF%D8%B3" target="_blank" rel="noopener">اطلب عبر واتساب (رسائل فقط)</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="sec-books" class="section-header">
+      <h2 class="ar-text">قسم الكتب</h2>
+      <div class="section-sub en-text">Books Section</div>
+      <div class="section-note">اختر الكتاب واضغط على زر الطلب عبر واتساب | Select a book to order via WhatsApp</div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div>
+          <span class="badge book">كتاب | Book</span>
+          <h3 class="ar-text">كتاب القضاء على إسرائيل في ساعة</h3>
+          <div class="title-en en-text">Eliminating Israel in an Hour</div>
+        </div>
+        <div>
+          <div class="price">١٠٠ جنيه مصري • 100 EGP</div>
+          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%A1%20%D8%B9%D9%84%D9%89%20%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%20%D9%81%D9%8A%20%D8%B3%D8%A7%D8%B9%D8%A9" target="_blank" rel="noopener">اطلب عبر واتساب (رسائل فقط)</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="badge book">كتاب | Book</span>
+          <h3 class="ar-text">كتاب الأمة العربية كافرة منذ الإمام الشافعي</h3>
+          <div class="title-en en-text">The Arab Nation Has Been Disbelieving Since Imam Al-Shafi'i</div>
+        </div>
+        <div>
+          <div class="price">١٠٠ جنيه مصري • 100 EGP</div>
+          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%A3%D9%85%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%83%D8%A7%D9%81%D8%B1%D8%A9%20%D9%85%D9%86%D8%B0%20%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D9%85%20%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%8A" target="_blank" rel="noopener">اطلب عبر واتساب (رسائل فقط)</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="badge book">كتاب | Book</span>
+          <h3 class="ar-text">كتاب خطورة السفر لأمريكا</h3>
+          <div class="title-en en-text">The Danger of Traveling to America</div>
+        </div>
+        <div>
+          <div class="price">٥٠ جنيه مصري • 50 EGP</div>
+          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%AE%D8%B7%D9%88%D8%B1%D8%A9%20%D8%A7%D9%84%D8%B3%D9%81%D8%B1%20%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7" target="_blank" rel="noopener">اطلب عبر واتساب (رسائل فقط)</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="badge book">كتاب | Book</span>
+          <h3 class="ar-text">كتاب غنائم لبلادي وأهلها</h3>
+          <div class="title-en en-text">Spoils for My Country and Its People</div>
+        </div>
+        <div>
+          <div class="price">٤٠ جنيه مصري • 40 EGP</div>
+          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%BA%D9%86%D8%A7%D8%A6%D9%85%20%D9%84%D8%A8%D9%84%D8%A7%D8%AF%D9%8A%20%D9%88%D8%A3%D9%87%D9%84%D9%87%D8%A7" target="_blank" rel="noopener">اطلب عبر واتساب (رسائل فقط)</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="badge book">كتاب | Book</span>
+          <h3 class="ar-text">كتاب كنت كافرًا بلعبي لكرة القدم</h3>
+          <div class="title-en en-text">I Was a Disbeliever Through Playing Football</div>
+        </div>
+        <div>
+          <div class="price">٣٥ جنيه مصري • 35 EGP</div>
+          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%B7%D9%84%D8%A8%20%D9%83%D8%AA%D8%A7%D8%A8%20%D9%83%D9%86%D8%AA%20%D9%83%D8%A7%D9%81%D8%B1%D8%A7%20%D8%A8%D9%84%D8%B9%D8%A8%D9%8A%20%D9%84%D9%83%D8%B1%D8%A9%20%D8%A7%D9%84%D9%82%D8%AF%D9%85" target="_blank" rel="noopener">اطلب عبر واتساب (رسائل فقط)</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="sec-covers" class="section-header">
+      <h2 class="ar-text">أغلفة مؤرشفة ومنتجة وصور الإصدارات</h2>
+      <div class="section-sub en-text">Archived &amp; Production Covers &amp; Release Images</div>
+      <div class="section-note">تظهر الصور المرفوعة في المستودع تلقائيًا | Uploaded repo images appear automatically</div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div>
+          <img class="card-thumb" src="1797097835060.jpg" alt="غلاف إصدار 1" onerror="this.style.display='none'" />
+          <span class="badge extra">غلاف | Cover</span>
+          <h3 class="ar-text">غلاف إصدار (1)</h3>
+          <div class="title-en en-text">Release Cover (1)</div>
+          <div class="meta">1797097835060.jpg</div>
+        </div>
+        <div>
+          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%BA%D9%84%D8%A7%D9%81%20%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%201" target="_blank" rel="noopener">استفسار عبر واتساب</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <img class="card-thumb" src="covers/1000014438.jpg" alt="غلاف إصدار 2" onerror="this.style.display='none'" />
+          <span class="badge extra">غلاف | Cover</span>
+          <h3 class="ar-text">غلاف إصدار (2)</h3>
+          <div class="title-en en-text">Release Cover (2)</div>
+          <div class="meta">covers/1000014438.jpg</div>
+        </div>
+        <div>
+          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%BA%D9%84%D8%A7%D9%81%20%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1%202" target="_blank" rel="noopener">استفسار عبر واتساب</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="sec-art" class="section-header">
+      <h2 class="ar-text">أعمال فنية</h2>
+      <div class="section-sub en-text">Artistic Works</div>
+      <div class="section-note">نماذج شمعية للمجوهرات والأطقم، ومنحوتات وتشكيلات زخرفية وأغلفة</div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <div>
+          <span class="badge extra">فن | Art</span>
+          <h3 class="ar-text">نماذج شمعية للمجوهرات والأطقم</h3>
+          <div class="title-en en-text">Wax Jewelry Master Models &amp; Sets</div>
+          <div class="meta">ماستر موديل شمعي مخصص للسباكة في الورش (بدون أحجار أو أشخاص).</div>
+        </div>
+        <div>
+          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A7%D9%84%D9%86%D9%85%D8%A7%D8%B0%D8%AC%20%D8%A7%D9%84%D8%B4%D9%85%D8%B9%D9%8A%D8%A9%20%D9%84%D9%84%D9%85%D8%AC%D9%88%D9%87%D8%B1%D8%A7%D8%AA" target="_blank" rel="noopener">تواصل عبر واتساب</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="badge extra">نحت | Sculpture</span>
+          <h3 class="ar-text">نحت وتشكيل زخرفي ومجسمات</h3>
+          <div class="title-en en-text">Sculptures &amp; Decorative Modeling</div>
+          <div class="meta">أعمال نحت وتشكيل فني وزخرفي وتناسق نسب وتفاصيل بارزة.</div>
+        </div>
+        <div>
+          <a class="btn-wa" href="https://wa.me/201010667543?text=%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D9%86%D8%AD%D8%AA%20%D9%88%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84" target="_blank" rel="noopener">تواصل عبر واتساب</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="sec-letters" class="section-header">
+      <h2 class="ar-text">رسائل إلى
